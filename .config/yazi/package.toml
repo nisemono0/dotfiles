@@ -24,27 +24,23 @@ rev = "3f4f1a3"
 
 [[plugin.deps]]
 use = "nisemono0/yazi-plugins:enhanced-ui"
-rev = "d8e78b8"
+rev = "3646e17"
 
 [[plugin.deps]]
 use = "nisemono0/yazi-plugins:confirm-quit"
-rev = "d8e78b8"
+rev = "3646e17"
 
 [[plugin.deps]]
 use = "nisemono0/yazi-plugins:move-parentdir"
-rev = "d8e78b8"
+rev = "3646e17"
 
 [[plugin.deps]]
 use = "nisemono0/yazi-plugins:audio-preview"
-rev = "d8e78b8"
+rev = "3646e17"
 
 [[plugin.deps]]
 use = "nisemono0/yazi-plugins:mangathumb"
-rev = "d8e78b8"
-
-[[plugin.deps]]
-use = "nisemono0/yazi-plugins:open-with-cmd"
-rev = "d8e78b8"
+rev = "3646e17"
 
 [[plugin.deps]]
 use = "nisemono0/bookmarks"
@@ -52,7 +48,7 @@ rev = "01cc9bb"
 
 [[plugin.deps]]
 use = "nisemono0/yazi-plugins:simple-mediainfo"
-rev = "d8e78b8"
+rev = "3646e17"
 
 [[plugin.deps]]
 use = "AminurAlam/yazi-plugins:spot"
@@ -69,6 +65,10 @@ rev = "d46e17f"
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
 rev = "bebf713"
+
+[[plugin.deps]]
+use = "Ape/open-with-cmd"
+rev = "56705e2"
 
 [flavor]
 deps = []
