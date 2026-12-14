@@ -6,6 +6,7 @@ libwebp-utils
 libxnvctrl
 lvm2
 python-mutagen
+python-orjson
 python-pycryptodomex
 rtkit
 ttf-nerd-fonts-symbols
